@@ -7,25 +7,25 @@ class PlannotatorTui < Formula
   # sha256 values come from the SHA256SUMS asset of the matching release.
   on_macos do
     on_arm do
-      url "https://github.com/plannotator/plannotator-tui/releases/download/v0.15.0/plannotator-tui-aarch64-apple-darwin"
-      sha256 "37f568aab09894ff37702bd13e58db03941ae9ec0124d5c0bae938d11013ce3d"
+      url "https://github.com/plannotator/plannotator-tui/releases/download/v0.15.1/plannotator-tui-aarch64-apple-darwin"
+      sha256 "d39ae7f78074b714d326d75d1b53a957d9eb773cbfe08cea893a769607662753"
     end
 
     on_intel do
-      url "https://github.com/plannotator/plannotator-tui/releases/download/v0.15.0/plannotator-tui-x86_64-apple-darwin"
-      sha256 "f2341c9a7e6f305b864e70bdec6800649c4cec6763154febe37219d95a9906f1"
+      url "https://github.com/plannotator/plannotator-tui/releases/download/v0.15.1/plannotator-tui-x86_64-apple-darwin"
+      sha256 "477e099cac6b86637f4e394215dc98c107adaadd77c773441020c718dbfca514"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/plannotator/plannotator-tui/releases/download/v0.15.0/plannotator-tui-aarch64-unknown-linux-gnu"
-      sha256 "0d377d46793ad989f927597ed40d12231b813e22549d28a07c0afc4f7b792da7"
+      url "https://github.com/plannotator/plannotator-tui/releases/download/v0.15.1/plannotator-tui-aarch64-unknown-linux-gnu"
+      sha256 "4c9d7b4a209197720cc7a3f2a7c5dd2780cfdede18b6a76f4027269cd9fd072d"
     end
 
     on_intel do
-      url "https://github.com/plannotator/plannotator-tui/releases/download/v0.15.0/plannotator-tui-x86_64-unknown-linux-gnu"
-      sha256 "93615b3efb0578aa96368fc4aa7022a824fddd48c61daa2d37702f2595fdb488"
+      url "https://github.com/plannotator/plannotator-tui/releases/download/v0.15.1/plannotator-tui-x86_64-unknown-linux-gnu"
+      sha256 "7c58d30249f65e7ba517b1020f902b22c9ab65fc888b28eada20ab992c37f43f"
     end
   end
 
